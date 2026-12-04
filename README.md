@@ -62,4 +62,5 @@ A Python tool that identifies common PC hardware issues and gives troubleshootin
 ## 📫 Connect With Me
 
 **LinkedIn:** [linkedin.com/in/virajd0](https://www.linkedin.com/in/virajd0)
+
 **Email:** virajdaphal466@gmail.com
